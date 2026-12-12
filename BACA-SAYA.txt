@@ -1,0 +1,8 @@
+BK DIGITAL - Proyek Aplikasi Android
+Cara membuat APK (tanpa Android Studio):
+1. Buat akun di github.com, lalu buat repository baru (Private/Public).
+2. Upload SEMUA isi folder ini (termasuk folder tersembunyi .github) ke repository.
+3. Buka tab "Actions", tunggu proses "Build APK" selesai (sekitar 5-10 menit).
+4. Klik proses yang selesai, unduh "BK-Digital-APK" di bagian Artifacts, ekstrak zip, ambil app-debug.apk.
+5. Kirim APK ke HP Android, buka, izinkan "install dari sumber tidak dikenal".
+Mengubah isi aplikasi: edit file www/index.html lalu upload ulang.
