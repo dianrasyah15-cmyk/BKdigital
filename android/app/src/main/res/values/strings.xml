@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BK Digital</string>
+    <string name="title_activity_main">BK Digital</string>
+    <string name="package_name">id.sch.sman2lutim.bkdigital</string>
+    <string name="custom_url_scheme">id.sch.sman2lutim.bkdigital</string>
+</resources>
